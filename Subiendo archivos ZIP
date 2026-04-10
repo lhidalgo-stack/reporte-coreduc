@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#1a7a4a" />
+    <title>Reporte Semanal · COREDUC</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📋</text></svg>" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
+
+{
+  "name": "reporte-coreduc",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.1",
+    "vite": "^5.0.0"
+  }
+}
+
+# 📋 Reporte Semanal COREDUC
+
+Sistema de seguimiento diario del estudiante para el equipo de aula.
+
+## 🚀 Publicar en Vercel (3 pasos, gratis)
+
+### Paso 1 — Sube el proyecto a GitHub
+1. Ve a **github.com** → inicia sesión (o crea cuenta gratis)
+2. Haz clic en **"New repository"** → Nombre: `reporte-coreduc` → **Create**
+3. En tu computador, abre la carpeta de este proyecto
+4. Arrastra todos los archivos al recuadro de GitHub en el navegador → **Commit**
+
+### Paso 2 — Conecta Vercel
+1. Ve a **vercel.com** → inicia sesión con tu cuenta de GitHub
+2. Haz clic en **"Add New Project"**
+3. Selecciona el repositorio `reporte-coreduc`
+4. Haz clic en **"Deploy"** — Vercel detecta Vite automáticamente
+
+### Paso 3 — Comparte el link
+- Vercel te entrega un link como: `reporte-coreduc.vercel.app`
+- Ese link es tu app. ¡Compártelo con todo el equipo!
+
+---
+
+## 🔑 Cambiar la contraseña
+
+Abre `src/App.jsx` y busca la línea:
+```
+const TEACHER_PASSWORD = "coreduc2026";
+```
+Cámbiala por la clave que quieras.
+
+## 👩‍🏫 Agregar estudiantes
+
+En el mismo archivo `src/App.jsx`, busca:
+```js
+const STUDENTS_DEFAULT = [
+  { id:"1", nombre:"Luigi Donatto Sbarbaro Vargas", curso:"1º Básico A" },
+  { id:"2", nombre:"Estudiante 2", curso:"1º Básico A" },
+];
+```
+Agrega una línea por cada estudiante. También puedes agregarlos directamente desde la app.
+
+## 💾 Datos guardados
+
+Los datos se guardan automáticamente en el navegador de cada dispositivo.
+Cada semana comienza con formulario en blanco — los datos anteriores se conservan.
+
+## 📱 Compatible con
+
+- Chrome, Safari, Firefox (celular y computador)
+- Se puede "instalar" en el celular como app (agregar a pantalla de inicio)
+
+import { defineConfig } from 'vite'
+import react from '@vitejs/plugin-react'
+
+export default defineConfig({
+  plugins: [react()],
+})
